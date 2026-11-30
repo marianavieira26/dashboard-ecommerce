@@ -14,3 +14,4 @@ gráficos sobre os produtos (preço, nota e gênero).
 
 - `meu-dashboard.py`: código da aplicação
 - `ecommerce_estatistica.csv`: dados usados nos gráficos
+  
